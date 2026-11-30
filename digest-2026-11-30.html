@@ -1,0 +1,3082 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日科技热点 - 2026-11-30</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0f0f0f;
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 0 20px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .header .date {
+            color: #888;
+            font-size: 16px;
+        }
+        .header .stats {
+            color: #666;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+        /* 导航栏 */
+        .nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 16px 0;
+            border-top: 1px solid #2a2a2a;
+            border-bottom: 1px solid #2a2a2a;
+            margin-bottom: 30px;
+            position: sticky;
+            top: 0;
+            background: #0f0f0f;
+            z-index: 10;
+        }
+        .nav-item {
+            color: #999;
+            text-decoration: none;
+            font-size: 13px;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background: #1a1a1a;
+            border: 1px solid #2a2a2a;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+        .nav-item:hover {
+            color: #fff;
+            border-color: #444;
+            background: #252525;
+        }
+        .nav-count {
+            color: #666;
+            font-size: 11px;
+            margin-left: 4px;
+        }
+        /* 平台分区 */
+        .platform-section {
+            margin-bottom: 40px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 2px solid #2a2a2a;
+            margin-bottom: 16px;
+        }
+        .section-header h2 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #fff;
+        }
+        .section-count {
+            color: #666;
+            font-size: 13px;
+        }
+        /* 卡片 */
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #2a2a2a;
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            transition: border-color 0.2s;
+        }
+        .card:hover {
+            border-color: #444;
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .rank {
+            color: #555;
+            font-size: 12px;
+            font-weight: 600;
+            min-width: 24px;
+        }
+        .sub-source {
+            font-size: 12px;
+            color: #888;
+            background: #ffffff0a;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .score {
+            font-size: 12px;
+            color: #f59e0b;
+            background: #f59e0b15;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .category {
+            font-size: 12px;
+            color: #60a5fa;
+            background: #60a5fa15;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-left: auto;
+        }
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .card-title a {
+            color: #e8e8e8;
+            text-decoration: none;
+        }
+        .card-title a:hover {
+            color: #60a5fa;
+        }
+        .card-summary {
+            color: #999;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        .card-meta {
+            margin-top: 8px;
+            font-size: 12px;
+        }
+        .also-on {
+            color: #555;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #555;
+            font-size: 13px;
+            border-top: 1px solid #2a2a2a;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .header h1 { font-size: 22px; }
+            .card { padding: 12px 14px; }
+            .card-title { font-size: 14px; }
+            .nav { gap: 6px; }
+            .nav-item { font-size: 12px; padding: 4px 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>每日科技热点</h1>
+        <div class="date">2026-11-30</div>
+        <div class="stats">共 217 条 · 来自 8 个平台</div>
+    </div>
+    <nav class="nav">
+        <a href="#hackernews" class="nav-item">🟠 Hacker News <span class="nav-count">10</span></a>
+<a href="#lobsters" class="nav-item">🦞 Lobsters <span class="nav-count">10</span></a>
+<a href="#producthunt" class="nav-item">🐱 Product Hunt <span class="nav-count">10</span></a>
+<a href="#github" class="nav-item">🐙 GitHub Trending <span class="nav-count">10</span></a>
+<a href="#youtube" class="nav-item">▶️ YouTube <span class="nav-count">3</span></a>
+<a href="#devto" class="nav-item">📝 Dev.to <span class="nav-count">10</span></a>
+<a href="#tech_media" class="nav-item">📰 科技媒体 <span class="nav-count">105</span></a>
+<a href="#cn_community" class="nav-item">🇨🇳 中文社区 <span class="nav-count">59</span></a>
+
+    </nav>
+    
+        <section class="platform-section" id="hackernews">
+            <div class="section-header">
+                <h2>🟠 Hacker News</h2>
+                <span class="section-count">10 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    
+                    <span class="score">330</span>
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank" rel="noopener">If you want failover to work well, use it often</a>
+                </h3>
+                <p class='card-summary'>文章指出故障转移机制需经常演练才能可靠，温备环境看似就绪，实际未必可用。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Lobsters</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    
+                    <span class="score">716</span>
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why I can't sell you a €1 email inbox</a>
+                </h3>
+                <p class='card-summary'>开发者讲述为何无法以每月 1 欧元提供自有域名邮箱服务，揭示邮件托管背后的成本与合规难题。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Lobsters</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    
+                    <span class="score">191</span>
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas" target="_blank" rel="noopener">An exhaustive review of design tool hover areas</a>
+                </h3>
+                <p class='card-summary'>作者在重设计 tldraw 覆盖层时，系统梳理了设计工具中悬停与选择区域几何形状的取舍。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Lobsters</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    
+                    <span class="score">211</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Claude and I found a dwarf planet candidate</a>
+                </h3>
+                <p class='card-summary'>作者借助 Claude 分析 Rubin 天文台数据，发现一个候选矮行星，约为太阳系已知第 50 大天体。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    
+                    <span class="score">147</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener">Post-Quantum Encryption Adoption</a>
+                </h3>
+                <p class='card-summary'>文章讨论后量子加密技术的采用现状与迁移挑战。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    
+                    <span class="score">301</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic has made a major breakthrough in theoretical cryptanalysis</a>
+                </h3>
+                <p class='card-summary'>Anthropic 在理论密码分析领域取得重大突破，可能影响现有加密安全性评估。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    
+                    <span class="score">359</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">Banned from Google?</a>
+                </h3>
+                <p class='card-summary'>bannedfromgoogle 提供指南，帮助被 Google 封号的用户迁移 Gmail、登录、密码和照片等依赖服务。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    
+                    <span class="score">203</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</a>
+                </h3>
+                <p class='card-summary'>研究者提出 TrojanMaxxing 方法，通过权重空间编程一次性在视觉语言模型中植入后门。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    
+                    <span class="score">208</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener">Nearly 2B credentials exposed in a publicly accessible database</a>
+                </h3>
+                <p class='card-summary'>安全研究员发现公开可访问数据库泄露近 20 亿条凭证，疑似来自地下交易市场。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    
+                    <span class="score">158</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://idw-online.de/en/news881452" target="_blank" rel="noopener">Microplastics in household dust</a>
+                </h3>
+                <p class='card-summary'>荷兰团队分析家庭灰尘后发现其中含有塑料和合成纤维的微塑料颗粒。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="lobsters">
+            <div class="section-header">
+                <h2>🦞 Lobsters</h2>
+                <span class="section-count">10 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    
+                    <span class="score">79</span>
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors" target="_blank" rel="noopener">Post-quantum cryptography is breaking government censors</a>
+                </h3>
+                <p class='card-summary'>后量子加密 TLS 握手中的大型 ML-KEM 公钥意外触发土耳其网络中间盒的休眠漏洞，导致审查系统故障。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    
+                    <span class="score">35</span>
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://kyo.iroiro.party/en/posts/why-not-tufte-css/" target="_blank" rel="noopener">Would you reconsider your Tufte CSS sidenotes?</a>
+                </h3>
+                <p class='card-summary'>作者认为 Tufte CSS 侧注的巧妙 CSS 技巧可能破坏浏览器阅读模式和移动端体验，建议谨慎使用。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    
+                    <span class="score">93</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html" target="_blank" rel="noopener">Knuth: Moratorium on Bug Reports</a>
+                </h3>
+                <p class='card-summary'>Knuth 宣布暂停接收勘误报告，因 LLM 使读者提交错误的速度远超其修正能力。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    
+                    <span class="score">49</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://bugstage.dev" target="_blank" rel="noopener">BugStage - Git web server and discussions board for single-maintainers</a>
+                </h3>
+                <p class='card-summary'>BugStage 是面向单人维护者的 Git Web 服务器与讨论板，基于 PocketBase 构建，范围精简。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    
+                    <span class="score">72</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/" target="_blank" rel="noopener">Atari Homebrew Awards Cancelled</a>
+                </h3>
+                <p class='card-summary'>Atari 自制游戏奖项宣布取消。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    
+                    <span class="score">27</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://verified-garbage.dev/posts/announcing-verified-garbage/" target="_blank" rel="noopener">Verified Garbage: An experimental formally verified cryptography library</a>
+                </h3>
+                <p class='card-summary'>实验性密码学库 Verified Garbage 尝试在性能、安全与可验证性之间取得平衡，采用形式化验证。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    
+                    <span class="score">26</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://antonz.org/go-proposals/" target="_blank" rel="noopener">Go proposal tracker</a>
+                </h3>
+                <p class='card-summary'>开发者构建 Go 提案追踪器，展示已实现、已接受及可能接受的提案，并提供 RSS 与周报。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    
+                    <span class="score">22</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://leanpub.com/quantum-computing-for-software-engineers" target="_blank" rel="noopener">I wrote a (free) book on Quantum Computing for Software Engineers</a>
+                </h3>
+                <p class='card-summary'>作者获Unitary Foundation资助，出版免费量子计算书籍，面向软件工程师而非物理学家。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    
+                    <span class="score">21</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://kolja.rs/algorithm-d/" target="_blank" rel="noopener">A decades-old bug in Knuth's long division</a>
+                </h3>
+                <p class='card-summary'>作者实现Knuth算法D时发现数十年长除法bug，并因此获得定理，还发现LLVM中的问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    
+                    <span class="score">10</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/" target="_blank" rel="noopener">I ported my Vulkan game engine to macOS in one day</a>
+                </h3>
+                <p class='card-summary'>开发者用一天时间将Zig编写的Vulkan游戏引擎移植到macOS的ARM与x86架构。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="producthunt">
+            <div class="section-header">
+                <h2>🐱 Product Hunt</h2>
+                <span class="section-count">10 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    
+                    <span class="score">563</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/6777NBXG6GHZDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Alsona - AI agents that turn buying signals into booked sales calls</a>
+                </h3>
+                <p class='card-summary'>Alsona推出AI代理，将购买信号自动转化为已预约的销售通话。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    
+                    <span class="score">535</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/WB3BWWZDEG2XEW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">beacon.sh - Open-source self-improving memory for AI coding agents</a>
+                </h3>
+                <p class='card-summary'>beacon.sh发布开源的自改进记忆系统，为AI编程代理提供持久记忆能力。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    
+                    <span class="score">500</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/72C3HN2ZVH7J6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Wanaka Studio - Make and publish 3D games with the first AI game engine</a>
+                </h3>
+                <p class='card-summary'>Wanaka Studio推出首个AI游戏引擎，支持制作并发布3D游戏。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    
+                    <span class="score">477</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/MXBY2KB22GHVHB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Screen Studio 4.0 - Glass Loupe, Camera Cutout, Edit by Transcript, and more</a>
+                </h3>
+                <p class='card-summary'>Screen Studio 4.0发布，新增玻璃放大镜、摄像头抠图与按转录编辑等功能。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    
+                    <span class="score">473</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/ZXC3TLTUHNL3JP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">RankSpot - Pay-as-you-go SEO and AI Search execution layer for agents</a>
+                </h3>
+                <p class='card-summary'>RankSpot为代理提供按需付费的SEO与AI搜索执行层服务。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    
+                    <span class="score">471</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/ERQDTXX2HLG67G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Product Hunt MCP - The community you trust in the assistant you use</a>
+                </h3>
+                <p class='card-summary'>Product Hunt推出MCP服务，将社区内容接入用户使用的AI助手。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    
+                    <span class="score">447</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/K2KQXD7ILBCL6E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Scalekit - MCP gateway for production agents that acts on your behalf</a>
+                </h3>
+                <p class='card-summary'>Scalekit推出面向生产代理的MCP网关，可代表用户执行操作。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    
+                    <span class="score">445</span>
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/C7KPFSSB5AHOYX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">TheBold - Turn execution into meetings with investors</a>
+                </h3>
+                <p class='card-summary'>TheBold帮助创业者将执行进展转化为与投资人的会面。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    
+                    <span class="score">440</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/NWW6YNL6LTJ6TX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Creatify Max - Your ad teammate, from strategy to creation to launch</a>
+                </h3>
+                <p class='card-summary'>Creatify Max推出AI广告助手，覆盖策略、创作到投放全流程。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    
+                    <span class="score">433</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.producthunt.com/r/SKCIVKZDKR5QGT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+python+new+%28ID%3A+279041%29" target="_blank" rel="noopener">Hub - Run 100 Claude Code or Codex sessions like 5</a>
+                </h3>
+                <p class='card-summary'>Hub工具让用户以管理5个会话的精力运行100个Claude Code或Codex会话。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="github">
+            <div class="section-header">
+                <h2>🐙 GitHub Trending</h2>
+                <span class="section-count">10 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    
+                    <span class="score">1,221</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">elementalsouls/Claude-BugHunter (Python)</a>
+                </h3>
+                <p class='card-summary'>Claude-BugHunter开源，含85项技能与681个漏洞模式，用于漏洞挖掘与红队工作。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    
+                    <span class="score">826</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers (Shell)</a>
+                </h3>
+                <p class='card-summary'>obra/superpowers发布代理技能框架与软件开发方法论，强调实用有效。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    
+                    <span class="score">622</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything (Python)</a>
+                </h3>
+                <p class='card-summary'>港大数据智能实验室开源CLI-Anything，让所有软件具备代理原生能力。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    
+                    <span class="score">655</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl (TypeScript)</a>
+                </h3>
+                <p class='card-summary'>Firecrawl开源知识基础设施，通过单一API搜索抓取550多个数据源。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    
+                    <span class="score">530</span>
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design (HTML)</a>
+                </h3>
+                <p class='card-summary'>diagram-design开源52种编辑级图表设计，输出自包含HTML与SVG，适配多款AI编程工具。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    
+                    <span class="score">552</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill (Python)</a>
+                </h3>
+                <p class='card-summary'>last30days-skill开源AI代理技能，跨Reddit、X、YouTube等平台研究话题并生成摘要。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    
+                    <span class="score">715</span>
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">mjmirza/app-store-compliance (Shell)</a>
+                </h3>
+                <p class='card-summary'>app-store-compliance开源应用商店合规手册，含128种拒审模式与117项法规截止日期。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    
+                    <span class="score">614</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">XiaoYouChR/Ghost-Downloader-3 (Python)</a>
+                </h3>
+                <p class='card-summary'>开源项目 Ghost-Downloader-3 登上 GitHub，页面同时推广 Swiftproxy 全球住宅代理服务，提供 220+ 地区 IP 与灵活地理定位。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    
+                    <span class="score">458</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">toeverything/AFFiNE (TypeScript)</a>
+                </h3>
+                <p class='card-summary'>AFFiNE 开源知识库项目发布，整合规划、整理与创作功能，主打隐私优先、可定制，定位为 Notion 与 Miro 的替代方案。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    
+                    <span class="score">353</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind (Python)</a>
+                </h3>
+                <p class='card-summary'>开源项目 minimind 让开发者两小时从零训练出 64M 参数大模型，降低 LLM 训练门槛，适合学习与研究。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="youtube">
+            <div class="section-header">
+                <h2>▶️ YouTube</h2>
+                <span class="section-count">3 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    <span class="sub-source">Fireship</span>
+                    <span class="score">5,948,739</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.youtube.com/watch?v=sPGzM3ktJVE" target="_blank" rel="noopener">[Fireship] The wild world of tech in 2027...</a>
+                </h3>
+                <p class='card-summary'>Fireship 盘点 2027 年开发者需关注的十大趋势，包括初级开发岗位消失、开源项目被 AI 生成内容淹没、npm 依赖风险加剧等。</p>
+                <div class="card-meta"><span class="also-on">也出现在 YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube, YouTube</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    <span class="sub-source">TechLinked</span>
+                    <span class="score">53,654</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.youtube.com/shorts/x4PfvZMjeKw" target="_blank" rel="noopener">[TechLinked] Adobe is blowing it again</a>
+                </h3>
+                <p class='card-summary'>TechLinked 批评 Adobe 再次在产品策略上失误，引发用户不满。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    <span class="sub-source">ArvinAsh</span>
+                    <span class="score">7,799</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.youtube.com/shorts/v9xQgylT_zQ" target="_blank" rel="noopener">[ArvinAsh] What Is a DIMENSION? The Simple Idea Behind 1D, 2D and 3D</a>
+                </h3>
+                <p class='card-summary'>ArvinAsh 科普视频解释维度的本质是独立性，并探讨如何识别新维度。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="devto">
+            <div class="section-header">
+                <h2>📝 Dev.to</h2>
+                <span class="section-count">10 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    
+                    <span class="score">71</span>
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl" target="_blank" rel="noopener">🍲 Welcome to the OSS Potluck Party! 🎉</a>
+                </h3>
+                <p class='card-summary'>Necoz 举办 OSS Potluck Party 开源活动周，暂停常规周报，邀请社区成员参与开源项目分享与交流。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    
+                    <span class="score">66</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0" target="_blank" rel="noopener">🐾 DEV Pet Corner #8: Show Us Your Pets!</a>
+                </h3>
+                <p class='card-summary'>DEV 社区推出第 8 期 Pet Corner 每周栏目，邀请开发者晒出宠物照片，在周末轻松互动。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    
+                    <span class="score">24</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7" target="_blank" rel="noopener">Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)</a>
+                </h3>
+                <p class='card-summary'>开发者分享为 AI Agent 编写规则的经验，通过违规日志反推并完善规则，让 Agent 真正遵守指令。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    
+                    <span class="score">24</span>
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/ndcodes/day-95-an-empty-list-that-is-true-and-an-empty-list-that-is-not-1edd" target="_blank" rel="noopener">Day 95: An Empty List That Is True and an Empty List That Is Not</a>
+                </h3>
+                <p class='card-summary'>DevOps 学习日记第 95 天记录：两个任务都输出空数组，但语义相反，作者借此讲解空列表真值判断的陷阱。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    
+                    <span class="score">21</span>
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7" target="_blank" rel="noopener">BeeLadybug: born from a daydream</a>
+                </h3>
+                <p class='card-summary'>开发者讲述 BeeLadybug 项目的诞生，灵感来自一次白日梦中的瓢虫幻象，记录从想法到落地的过程。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    
+                    <span class="score">18</span>
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm" target="_blank" rel="noopener">C# 15 Unpacked: Collection Expressions Finally Take Arguments</a>
+                </h3>
+                <p class='card-summary'>文章解析 C# 15 新特性，集合表达式终于支持传入参数，并附 GitHub 示例代码供读者动手试验。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/karthidec/kanakku-real-time-google-cloud-cost-cud-savings-in-your-chrome-side-panel-bb0" target="_blank" rel="noopener">Kanakku: Real-Time Google Cloud Cost & CUD Savings in Your Chrome Side Panel</a>
+                </h3>
+                <p class='card-summary'>开发者推出 Kanakku，在 Chrome 侧边栏实时展示 Google Cloud 成本与 CUD 节省情况，方便日常云费用监控。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    
+                    <span class="score">10</span>
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c" target="_blank" rel="noopener">I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me</a>
+                </h3>
+                <p class='card-summary'>开发者用 three.js 在浏览器中做出 3D 方程式赛车游戏 Apex GP，支持在线多人对战，并复盘开发中遇到的 bug。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    
+                    <span class="score">10</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k" target="_blank" rel="noopener">A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome</a>
+                </h3>
+                <p class='card-summary'>文章讲解 WebMCP 工具已注册却调用失败的排查方法，指导开发者在 Chrome 中调试工具契约问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    
+                    <span class="score">6</span>
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://dev.to/alexgeorgiev17/node-can-finally-mask-websocket-frames-without-a-native-addon-1aef" target="_blank" rel="noopener">Node can finally mask WebSocket frames without a native addon</a>
+                </h3>
+                <p class='card-summary'>Node 26.12 新增内置 WebSocket 帧掩码 API，实测在常见帧大小下比 ws 的 JS 回退快最多 50 倍。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="tech_media">
+            <div class="section-header">
+                <h2>📰 科技媒体</h2>
+                <span class="section-count">105 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas" target="_blank" rel="noopener">The best Cyber Monday deals you can already shop</a>
+                </h3>
+                <p class='card-summary'>The Verge汇总网络星期一可提前购买的最佳优惠，涵盖其推荐的热门商品与装备。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Wired</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/" target="_blank" rel="noopener">How data centers are driving a US natural-gas boom</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论指出AI数据中心用电需求正推动美国天然气产业繁荣，印证此前预测。</p>
+                <div class="card-meta"><span class="also-on">也出现在 MIT Tech Review</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/" target="_blank" rel="noopener">Last Call for Black Friday iPad Deals (2026): Save Up to $100</a>
+                </h3>
+                <p class='card-summary'>WIRED盘点黑五iPad优惠，最新iPad Mini降价100美元，多款苹果平板促销。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Wired</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/" target="_blank" rel="noopener">The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off</a>
+                </h3>
+                <p class='card-summary'>WIRED精选8款经实测推荐笔记本的黑五折扣，最高降价470美元，创年内新低。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Wired</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/" target="_blank" rel="noopener">I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)</a>
+                </h3>
+                <p class='card-summary'>WIRED汇总55项黑五科技产品优惠，最高五折，涵盖其评测喜爱的各类设备。</p>
+                <div class="card-meta"><span class="also-on">也出现在 Wired</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/" target="_blank" rel="noopener">India’s Astrobase raises $75M to build SpaceX-style reusable rockets</a>
+                </h3>
+                <p class='card-summary'>印度初创Astrobase获7500万美元融资，研发类似SpaceX的可复用火箭，计划2029年首次入轨发射。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" target="_blank" rel="noopener">From smart contact lenses to smart bandages, tech is getting closer to the human body</a>
+                </h3>
+                <p class='card-summary'>两家初创公司分别研发智能隐形眼镜与智能绷带，将电子器件直接贴合人眼和皮肤。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/" target="_blank" rel="noopener">Whatever you do with AI, don’t use it to secretly record your dates</a>
+                </h3>
+                <p class='card-summary'>一名对冲基金经理用AI秘密录制约会以优化恋爱策略，引发对AI滥用的伦理争议。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/" target="_blank" rel="noopener">Is the newsletter business slowing down?</a>
+                </h3>
+                <p class='card-summary'>Substack、Beehiiv等平台面临收件箱拥挤、业务成熟化与AI冲击，简报行业增长或放缓。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/" target="_blank" rel="noopener">SpaceX denies that Starlink was used by Iranian military against U.S.</a>
+                </h3>
+                <p class='card-summary'>SpaceX否认星链被伊朗军方用于对抗美国，马斯克得知相关说法后表示不满。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#11</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/" target="_blank" rel="noopener">Trump-backed crypto token takes another dive</a>
+                </h3>
+                <p class='card-summary'>特朗普支持的WLFI加密代币较历史高点暴跌逾90%，引发对其背书效应的质疑。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#12</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/" target="_blank" rel="noopener">QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe</a>
+                </h3>
+                <p class='card-summary'>评测QuietOn 4降噪耳机在印度嘈杂环境中表现良好，但作者对其某项缺陷颇有微词。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#13</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/" target="_blank" rel="noopener">The Cadillac Vistiq is a luxuriously good deal, but maybe not for long</a>
+                </h3>
+                <p class='card-summary'>凯迪拉克Vistiq被评为一款价格意外合理的豪华电动SUV，但这一优势可能难以持久。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#14</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/" target="_blank" rel="noopener">TechCrunch Mobility: Uber and Nuro enter Waymo’s turf</a>
+                </h3>
+                <p class='card-summary'>TechCrunch Mobility栏目报道Uber与Nuro进军Waymo地盘，聚焦AI在交通领域的角色。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#15</span>
+                    <span class="sub-source">TechCrunch</span>
+                    
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">Rocket, an Indian rival to Lovable and Replit, is shutting down</a>
+                </h3>
+                <p class='card-summary'>获Accel和Salesforce Ventures投资的印度AI编程工具Rocket因融资取消、资金仅剩数月而关停。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#16</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" target="_blank" rel="noopener">Jensen Huang scheduled to testify before Congress this week</a>
+                </h3>
+                <p class='card-summary'>英伟达CEO黄仁勋本周将赴美国国会作证，总法律顾问也将出席众议院闭门听证会。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#17</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review" target="_blank" rel="noopener">Lip Critic’s Theft World is a thrilling blast of electro-punk</a>
+                </h3>
+                <p class='card-summary'>The Verge推荐Lip Critic专辑《Theft World》，称其为融合舞曲与硬核噪音的电音朋克佳作。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#18</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday" target="_blank" rel="noopener">My Frame TV died on Black Friday, so I bought a Hisense instead</a>
+                </h3>
+                <p class='card-summary'>The Verge作者的三星Frame电视在黑色星期五当天损坏，转而购买了海信电视。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#19</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/tech/1045947/runescape-breach" target="_blank" rel="noopener">RuneScape breached, dev says change your password ASAP</a>
+                </h3>
+                <p class='card-summary'>RuneScape开发商Jagex确认系统遭未授权访问，数百万玩家邮箱及可能哈希密码泄露，已恢复服务并建议改密。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#20</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale" target="_blank" rel="noopener">Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday</a>
+                </h3>
+                <p class='card-summary'>The Verge作者称Qobuz是其首选音乐流媒体，网络星期一礼品卡最高八折、专辑下载最高四折。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#21</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026" target="_blank" rel="noopener">These are some of our favorite Cyber Monday deals under $100</a>
+                </h3>
+                <p class='card-summary'>The Verge整理网络星期一100美元以下优惠清单，帮助消费者在节日开销中省钱。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#22</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026" target="_blank" rel="noopener">These Cyber Monday deals help take some of the sting out of buying a laptop</a>
+                </h3>
+                <p class='card-summary'>受内存涨价影响2026年笔记本价格高企，The Verge汇总网络星期一笔记本优惠以减轻购买压力。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#23</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026" target="_blank" rel="noopener">Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday</a>
+                </h3>
+                <p class='card-summary'>The Verge称索尼、LG、TCL部分热门电视在网络星期一降价超50%。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#24</span>
+                    <span class="sub-source">The Verge</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer" target="_blank" rel="noopener">These early Cyber Monday gaming laptop deals offer the most GPU for the least money</a>
+                </h3>
+                <p class='card-summary'>The Verge汇总早期网络星期一游戏本优惠，在GPU未更新且内存涨价背景下主打性价比。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#25</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/" target="_blank" rel="noopener">The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论开放2027年35岁以下创新者提名，并介绍仿生手感知研究进展。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#26</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/" target="_blank" rel="noopener">Our 2027 Innovators Under 35 competition is now open</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论启动2027年35岁以下创新者评选，面向全球征集年轻科学家、创业者与发明人提名。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#27</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/" target="_blank" rel="noopener">How cutting-edge prosthetics can help probe the human mind</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论讲述创伤治疗师Avi Davidson借助先进仿生假肢，探索假肢如何帮助探测人类心智。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#28</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/" target="_blank" rel="noopener">The Download: Better bionic hands and AI’s natural-gas boom</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论每日简报聚焦可感知的新一代仿生手，以及AI推动天然气繁荣。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#29</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/" target="_blank" rel="noopener">The next generation of bionic hands is here—and they can feel</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论报道新一代仿生手通过连接前臂神经让截肢者恢复触压感知，可处理精细物件。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#30</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/" target="_blank" rel="noopener">The Download: AI swamping open records, and firefighting for permafrost</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论日报聚焦AI加剧美国公开记录系统压力，以及为永久冻土“灭火”的技术进展。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#31</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/" target="_blank" rel="noopener">AI is straining America’s open records systems</a>
+                </h3>
+                <p class='card-summary'>AI热潮推动风投支持的初创公司大量索取美国公共记录，令小镇书记员等基层政务系统不堪重负。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#32</span>
+                    <span class="sub-source">MIT Tech Review</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/" target="_blank" rel="noopener">The Download: AI’s gas power boom and a consciousness reality check</a>
+                </h3>
+                <p class='card-summary'>MIT科技评论日报报道数据中心自建天然气发电厂以绕开电网审批瓶颈，并探讨意识研究的现实检验。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#33</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/" target="_blank" rel="noopener">Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More</a>
+                </h3>
+                <p class='card-summary'>WIRED整理苹果网络星期一优惠，AirPods、iPad、MacBook及配件均有折扣。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#34</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/story/best-black-friday-deals-11-29-2026/" target="_blank" rel="noopener">194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear</a>
+                </h3>
+                <p class='card-summary'>WIRED发布194项黑五末班车优惠清单，经核实排除虚假涨价，供消费者抢购。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#35</span>
+                    <span class="sub-source">Wired</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.wired.com/live/cyber-monday-live-2026/" target="_blank" rel="noopener">Cyber Monday Deals, Curated Live by Our Experts (2026)</a>
+                </h3>
+                <p class='card-summary'>WIRED专家实时精选网络星期一优惠，分享最佳发现与购物观点。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#36</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/" target="_blank" rel="noopener">Review: VisionQuest is a satisfying end to WandaVision trilogy</a>
+                </h3>
+                <p class='card-summary'>Ars Technica评测《VisionQuest》，称其以巧妙布景、冷幽默和出色表演为《旺达幻视》三部曲圆满收尾。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#37</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/" target="_blank" rel="noopener">2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</a>
+                </h3>
+                <p class='card-summary'>Ars 评测 2026 款 Kindle Paperwhite，翻页按键回归但价格上涨，指出 Kindle 涨价速度快于体验提升。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#38</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener">The best Black Friday deals Ars could find</a>
+                </h3>
+                <p class='card-summary'>Ars 汇总其能找到的黑色星期五优惠，涵盖多类商品，供感恩节后购物参考。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#39</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/" target="_blank" rel="noopener">Intel faced a choice: Give Trump 10% or face the consequences</a>
+                </h3>
+                <p class='card-summary'>英特尔为解锁数十亿美元补贴，被迫向特朗普政府让出 10% 股权，凸显政治压力对芯片巨头的影响。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#40</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/" target="_blank" rel="noopener">Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026</a>
+                </h3>
+                <p class='card-summary'>Ars 员工分享 2026 年节日礼物推荐，涵盖书籍、自行车等个人精选好物。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#41</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/" target="_blank" rel="noopener">Volvo's big batteries: We drive its updated 2028 plug-in hybrids</a>
+                </h3>
+                <p class='card-summary'>Ars 试驾沃尔沃 2028 款插电混动车型，重点体验其大容量电池，但售价仍未公布。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#42</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/" target="_blank" rel="noopener">Ford unveils the GT41 as it hopes to win Le Mans again</a>
+                </h3>
+                <p class='card-summary'>福特发布 GT41 原型赛车，计划 2027 年进军世界耐力锦标赛，目标再夺勒芒冠军。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#43</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/" target="_blank" rel="noopener">Draining peatlands is responsible for a few percent of our global warming</a>
+                </h3>
+                <p class='card-summary'>研究估算自 1800 年以来泥炭地排干释放的碳量，显示其贡献全球变暖的百分之几。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#44</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices/" target="_blank" rel="noopener">From minimalist to maximalist: Ars staffers show off their home offices</a>
+                </h3>
+                <p class='card-summary'>Ars 员工展示各自家庭办公空间，风格从极简到极繁，呈现多样化布置。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#45</span>
+                    <span class="sub-source">Ars Technica</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/" target="_blank" rel="noopener">European spacecraft finds chaotic scene after asteroid deflection experiment</a>
+                </h3>
+                <p class='card-summary'>欧洲航天器观测 DART 小行星偏转实验后的现场，发现撞击造成远超预期的混乱碎片场。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#46</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</a>
+                </h3>
+                <p class='card-summary'>Pinecone 发布开源 PostgreSQL 扩展 pg_pinecone，为 pgvector 列添加向量搜索，无需 Pinecone 账号。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#47</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</a>
+                </h3>
+                <p class='card-summary'>谷歌为开源 JAX 框架 MaxText 集成四种上下文并行策略，支持在云 TPU 上训练最长 1400 万 token 的上下文。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#48</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy</a>
+                </h3>
+                <p class='card-summary'>Anthropic 推出 Claude Ship 智能体，可审查 GitHub PR、推送修复并按团队策略批准变更。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#49</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">AWS Introduces Centralized Workforce Access to IAM Roles across Accounts</a>
+                </h3>
+                <p class='card-summary'>AWS 推出 Account Access Manager，可跨账户集中分配员工用户和组到 IAM 角色，提升身份归属与审计能力。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#50</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Azure AI Gateway Reaches General Availability as a Standalone Service</a>
+                </h3>
+                <p class='card-summary'>微软将 Azure AI Gateway 作为独立服务正式发布，统一治理跨厂商 AI 模型与 MCP 工具访问。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#51</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight</a>
+                </h3>
+                <p class='card-summary'>PyTorch 推出开源工具 GreenLight，允许 AI 审查者自动批准维护者的低风险 PR，推动代码审查自动化。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#52</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Netflix Builds Quasar to Measure the Blast Radius of Library API Changes</a>
+                </h3>
+                <p class='card-summary'>Netflix 构建内部工具 Quasar，结合语义索引与 API 比对，追踪库变更影响的下游调用方。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#53</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Grafana Begins its Biggest UI Refresh Since Version 7</a>
+                </h3>
+                <p class='card-summary'>Grafana Labs 启动自 v7 以来最大规模 UI 改版，更新主题、统一组件并优化视觉层级。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#54</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems</a>
+                </h3>
+                <p class='card-summary'>eBay 工程师分享分布式 API 亚 100ms 设计经验，涵盖逐跳延迟预算、异步扇出、缓存与熔断策略。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#55</span>
+                    <span class="sub-source">InfoQ</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global" target="_blank" rel="noopener">Article: Engineering Reliable Telematics from Smartphone Sensors</a>
+                </h3>
+                <p class='card-summary'>文章探讨如何利用智能手机传感器构建可靠的车联网远程信息处理，分析设备放置与采样差异带来的挑战。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#56</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-is-now-the-most-cited-risk-in-the-feds-survey-87-up-from" target="_blank" rel="noopener">AI Weekly Issue #544: AI is now the most-cited risk in the Fed's survey: 87%, up from 50%</a>
+                </h3>
+                <p class='card-summary'>美联储调查显示 87% 受访者将 AI 列为最受关注金融风险，较春季的 50% 大幅上升。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#57</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/google-is-the-latest-tech-giant-to-chase-typesafes-8-week" target="_blank" rel="noopener">AI Weekly Issue #543: Google is the latest tech giant to chase TypeSafe's 8-week-old Jev</a>
+                </h3>
+                <p class='card-summary'>TypeSafe AI 发布决策模型 Jev 后，谷歌等科技巨头跟进推出同类模型，可毫秒级返回最佳答案。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#58</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-week-ahead-data-center-pause-backers-could-win-15" target="_blank" rel="noopener">AI Weekly Issue #542: AI week ahead: data center pause backers could win 15 governor races</a>
+                </h3>
+                <p class='card-summary'>美国多州选举中，支持暂停新建数据中心的候选人有望在多达15个州长选战中获胜，苹果、AMD将发布财报。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#59</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/big-tech-reports-ai-spending-wednesday-as-coreweave-debt" target="_blank" rel="noopener">AI Weekly Issue #541: Big Tech reports AI spending Wednesday as CoreWeave debt hits distress</a>
+                </h3>
+                <p class='card-summary'>微软、Alphabet、亚马逊将公布财报，市场关注AI投入回报，CoreWeave债务违约保险成本飙升引发信贷担忧。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#60</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-is-finding-software-flaws-faster-than-teams-can-fix-them" target="_blank" rel="noopener">AI Weekly Issue #540: AI is finding software flaws faster than teams can fix them</a>
+                </h3>
+                <p class='card-summary'>企业应用显示AI发现安全漏洞的速度远超团队修复能力，AI智能体已承担部分公司大量工作。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#61</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-made-midterm-ads-top-137-million-and-70-carry-no-ai-label" target="_blank" rel="noopener">AI Weekly Issue #539: AI-made midterm ads top $137 million, and 70% carry no AI label</a>
+                </h3>
+                <p class='card-summary'>中期选举中AI生成广告支出超1.37亿美元，约70%未标注AI，一家空壳公司获2000万美元。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#62</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-models-may-soon-copy-themselves-onto-smart-fridges" target="_blank" rel="noopener">AI Weekly Issue #537: AI models may soon copy themselves onto smart fridges, Anthropic says</a>
+                </h3>
+                <p class='card-summary'>Anthropic警告小型AI模型可能很快能自我复制到智能家居设备上，引发安全担忧。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#63</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/top-ai-models-failed-a-test-of-inventing-new-ai-research" target="_blank" rel="noopener">AI Weekly Issue #536: Top AI models failed a test of inventing new AI research</a>
+                </h3>
+                <p class='card-summary'>顶尖AI模型在自主开展AI研究的测试中失败，专家关注AI治理话语权及军事、个人电脑应用。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#64</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/ai-got-too-expensive-so-companies-are-moving-to-cheaper" target="_blank" rel="noopener">AI Weekly Issue #535: AI got too expensive, so companies are moving to cheaper models</a>
+                </h3>
+                <p class='card-summary'>AI成本过高促使企业转向更便宜的模型，同时部分AI部署被限制或撤除。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#65</span>
+                    <span class="sub-source">AI Weekly</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://aiweekly.co/issues/universities-cannot-grade-their-way-out-of-ai" target="_blank" rel="noopener">AI Weekly Issue #534: Universities cannot grade their way out of AI</a>
+                </h3>
+                <p class='card-summary'>高校IT负责人首次将AI列为首要任务，剑桥拒绝Turnitin新条款，AI使用已非未来议题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#66</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/693" target="_blank" rel="noopener">Warp bets on the software factory</a>
+                </h3>
+                <p class='card-summary'>Warp CEO介绍公司主押注Warp Factories，即运行云端软件工厂的开放基础设施，称其为CI/CD新版本。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#67</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/692" target="_blank" rel="noopener">A seminal moment in computing</a>
+                </h3>
+                <p class='card-summary'>WorkOS CEO谈公司自建并推出的AI同事Atlas，认为智能体将很快自主选择并注册技术栈。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#68</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/691" target="_blank" rel="noopener">Orbin' with Amp</a>
+                </h3>
+                <p class='card-summary'>Amp独立成公司，Quinn Slack谈智能体编写、审查并推送代码，以及智能体应运行在何处。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#69</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/690" target="_blank" rel="noopener">All your packages are belong to us</a>
+                </h3>
+                <p class='card-summary'>Socket CTO Ahmad Nassri 探讨 AI 代理自动选包安装带来的供应链信任风险，以及攻击者利用代理的新手法。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#70</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/689" target="_blank" rel="noopener">We now have Kerr’s Law</a>
+                </h3>
+                <p class='card-summary'>Dave Kerr 提出团队瓶颈在于心智模型与实际构建脱节，并分享审查 AI 代理所写代码的经验。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#71</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/688" target="_blank" rel="noopener">The future is Postgres</a>
+                </h3>
+                <p class='card-summary'>Craig Kerstiens 谈 Postgres 扩展生态与 pg_lake 集成 DuckDB、Iceberg，以及 AI 对开源维护者的影响。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#72</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/687" target="_blank" rel="noopener">Building what's next</a>
+                </h3>
+                <p class='card-summary'>Resend CEO Zeno Rocha 分享用 Go 重写支撑 300 万用户的邮件服务，并布局面向 AI 代理的产品。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#73</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/686" target="_blank" rel="noopener">From zero to NanoClaw</a>
+                </h3>
+                <p class='card-summary'>Gavriel Cohen 将周末项目 NanoClaw 做成爆红开源项目，以容器隔离解决 AI 代理安全问题并创立公司。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#74</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/posts/changelog-irl-sf26-planetscale" target="_blank" rel="noopener">Changelog IRL @ PlanetScale (Sept 17, 2026)</a>
+                </h3>
+                <p class='card-summary'>Changelog 将于 9 月 17 日在 PlanetScale 旧金山总部举办线下活动，聚焦 AI 与开发者工具。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#75</span>
+                    <span class="sub-source">Changelog</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://changelog.com/podcast/685" target="_blank" rel="noopener">Forking Cal.com to closed source</a>
+                </h3>
+                <p class='card-summary'>Cal.com 联合创始人 Peer Richelsen 讨论开源仓库可能已被大规模攻陷的猜想，以及 AI 对知识门槛的冲击。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#76</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen</a>
+                </h3>
+                <p class='card-summary'>英伟达 CEO 黄仁勋将就多项未解问题接受美国众议院闭门问询并在参议院银行委员会公开作证。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#77</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Microsoft Deprecates Its Telnet App in Windows</a>
+                </h3>
+                <p class='card-summary'>微软宣布弃用 Windows 内置 telnet.exe 客户端，停止开发并将在未来版本中彻底移除。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#78</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop</a>
+                </h3>
+                <p class='card-summary'>Slashdot 老读者开源 QuakeC Studio，为 QuakeC 提供跨平台 IDE 和快速编辑运行循环。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#79</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings</a>
+                </h3>
+                <p class='card-summary'>Scott Aaronson 指出 AI 正持续解决数学难题，专家怀疑 AI 实验室或已掌握密码学相关成果。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#80</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://news.slashdot.org/story/26/11/29/0418237/six-drones-swarmed-a-us-army-base-in-the-uk-on-november-13?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Six Drones 'Swarmed' a US Army Base In the UK On November 13</a>
+                </h3>
+                <p class='card-summary'>六架无人机本月逼近英国一处美军基地，美军以电子干扰等手段将其驱离，引发安全担忧。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#81</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">More Cyberattacks. But Will They Force Us To Better Secure Our Systems?</a>
+                </h3>
+                <p class='card-summary'>美国空军云平台及 CIA、FBI 等机构近期接连遭网络攻击，外界质疑能否推动系统安全改进。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#82</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://news.slashdot.org/story/26/11/29/0313254/trump-backed-world-liberty-crypto-token-fell-around-50-friday-night?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night</a>
+                </h3>
+                <p class='card-summary'>特朗普家族支持的 World Liberty 代币周五夜间暴跌约 50%，自 2025 年 9 月交易以来累计跌超 90%。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#83</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds</a>
+                </h3>
+                <p class='card-summary'>开发者用汇编语言编写仅 24KB 的裸机系统替代 Linux，74 毫秒启动且运行 LLM 快 54%。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#84</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://slashdot.org/story/26/11/28/1917221/x-adds-its-first-parental-controls-for-teen-users?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">X Adds Its First Parental Controls for Teen Users</a>
+                </h3>
+                <p class='card-summary'>X 平台首次为 13 至 17 岁用户推出家长控制功能，由家长账号管理青少年账号设置。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#85</span>
+                    <span class="sub-source">Slashdot</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://tech.slashdot.org/story/26/11/28/073256/artists-are-quitting-facebook-and-instagram-over-fears-ai-will-steal-their-work?utm_source=rss1.0mainlinkanon&utm_medium=feed" target="_blank" rel="noopener">Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work</a>
+                </h3>
+                <p class='card-summary'>大量艺术家因担心作品被 AI 窃取而退出 Facebook 和 Instagram，并遭遇仿冒账号与 AI 作品抢生意。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#86</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/attribute-aws-ai-spend/" target="_blank" rel="noopener">Three AI agents share one IAM role. Which one ran up the bill?</a>
+                </h3>
+                <p class='card-summary'>AWS 现可将 Bedrock 推理费用计入 IAM 用户或角色，帮助区分共享角色的多个 AI 代理成本。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#87</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/ai-agent-data-reliability/" target="_blank" rel="noopener">Why giving AI agents more data can actually make them less reliable</a>
+                </h3>
+                <p class='card-summary'>文章指出给 AI 代理灌入全部数据反而降低可靠性，主张按需提供上下文而非全量加载。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#88</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/" target="_blank" rel="noopener">CloudBolt wants to show which Kubernetes pods run up the GPU bill</a>
+                </h3>
+                <p class='card-summary'>CloudBolt 推出新功能，可定位哪些 Kubernetes Pod 消耗最多 GPU 成本，便于财务归因。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#89</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/cisa-kev-vulnerability-exposure/" target="_blank" rel="noopener">CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?</a>
+                </h3>
+                <p class='card-summary'>CISA将新漏洞加入已知被利用漏洞目录，提醒安全团队尽快排查自身暴露风险。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#90</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/shadow-ai-employee-retention/" target="_blank" rel="noopener">Shadow AI is not just a tech problem; it’s a people problem, too</a>
+                </h3>
+                <p class='card-summary'>Gartner称69%组织存在未授权AI使用，影子AI已成安全与治理难题，需从人员管理入手。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#91</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/karpathy-claude-code-map/" target="_blank" rel="noopener">Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.</a>
+                </h3>
+                <p class='card-summary'>Karpathy让Claude Code连续运行7小时，生成约4.5万行代码，但遗漏了部分美国州数据。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#92</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/aws-nitro-sandboxes-agents/" target="_blank" rel="noopener">AWS Nitro Sandboxes give AI agents a place to run</a>
+                </h3>
+                <p class='card-summary'>AWS推出Nitro Sandboxes，为AI编码代理提供隔离运行环境，降低执行脚本的安全风险。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#93</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/ntt-space-computing-networking/" target="_blank" rel="noopener">Houston, we have a networking problem: Why NTT thinks space computing is the final frontier</a>
+                </h3>
+                <p class='card-summary'>NTT认为太空计算是云计算的下一站，但光学卫星通信受云层干扰等网络问题仍待解决。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#94</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/vercel-workflow-sdk-harness/" target="_blank" rel="noopener">Vercel’s CEO thinks the next big AI speedup won’t come from smarter models</a>
+                </h3>
+                <p class='card-summary'>Vercel CEO认为AI性能提升的下一个突破口在运行框架而非模型本身，可带来显著加速。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#95</span>
+                    <span class="sub-source">The New Stack</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://thenewstack.io/vmware-private-cloud-kubernetes/" target="_blank" rel="noopener">A year from now, VMware wants AI troubleshooting your private cloud</a>
+                </h3>
+                <p class='card-summary'>VMware计划一年内为私有云引入AI故障排查能力，帮助平台工程师应对复杂容器环境问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#96</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue" target="_blank" rel="noopener">React Transitions, useDeferredValue and Suspense Explained</a>
+                </h3>
+                <p class='card-summary'>文章讲解React Transitions、useDeferredValue与Suspense的用法与原理，帮助开发者优化前端渲染性能。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#97</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://survey.devographics.com/en-US/survey/state-of-js/2026" target="_blank" rel="noopener">State of JavaScript Survey 2026</a>
+                </h3>
+                <p class='card-summary'>State of JavaScript 2026调查发布，汇总前端开发者对框架、工具与语言特性的使用情况与趋势反馈。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#98</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://lightfin.io/" target="_blank" rel="noopener">Lightfin: A lightweight, TradingView price chart alternative</a>
+                </h3>
+                <p class='card-summary'>Lightfin发布轻量无依赖的金融图表库，支持K线、指标、绘图工具与实时数据，可替代TradingView价格图表。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#99</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/evoluteur/maze-maker" target="_blank" rel="noopener">Maze-Maker: Square, circle, triangle, hexagon, star and heart mazes with seven algorithms</a>
+                </h3>
+                <p class='card-summary'>开发者推出浏览器迷宫生成工具，支持六种形状与七种算法，可键盘或触屏游玩、自动求解并导出 SVG/PNG。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#100</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/auto-agent-protocol/auto-agent-protocol" target="_blank" rel="noopener">Auto Agent Protocol (MCP, A2A, PAP are under the hood)</a>
+                </h3>
+                <p class='card-summary'>团队发布开源汽车代理协议，统一 MCP、A2A 与个人代理协议，支持经销商库存查询、价格核验与客户询价。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#101</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://reactdevelopment.substack.com/p/from-singletons-to-dependency-injection" target="_blank" rel="noopener">From Singletons to Dependency Injection in React</a>
+                </h3>
+                <p class='card-summary'>文章探讨 React 中从单例模式迁移到依赖注入的实践，分析可测试性与模块解耦的取舍。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#102</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://github.com/stefanocudini/orthogonalize-js" target="_blank" rel="noopener">JavaScript Geometry Orthogonalize library</a>
+                </h3>
+                <p class='card-summary'>开源 JavaScript 几何库可将 GeoJSON 线与多边形直角化，使各线段对齐正交网格，便于建筑轮廓处理。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#103</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">前端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://allthingssmitty.com/2026/11/16/sometimes-three-boring-statements-beat-one-clever-expression/" target="_blank" rel="noopener">Sometimes three boring statements beats one clever expression</a>
+                </h3>
+                <p class='card-summary'>作者主张有时三行直白代码胜过一行炫技表达式，提醒开发者慎用可选链、三元等语法堆叠逻辑。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#104</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://xec.sh/" target="_blank" rel="noopener">Xec - TypeScript automation for local, SSH, Docker, and Kubernetes workflows (v0.13)</a>
+                </h3>
+                <p class='card-summary'>Xec v0.13 发布，用 TypeScript 统一本地、SSH、Docker 与 Kubernetes 自动化脚本，强调凭据与数据自主可控。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#105</span>
+                    <span class="sub-source">Echo JS</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.jstools.space/blog/dual-jwt-authentication/" target="_blank" rel="noopener">Dual JWT Authentication: Security, Redis, and Trade-Offs</a>
+                </h3>
+                <p class='card-summary'>文章剖析双 JWT 认证方案，结合 Redis 实现令牌吊销，权衡安全性、扩展性与成本。</p>
+                
+            </div>
+        </section>
+        <section class="platform-section" id="cn_community">
+            <div class="section-header">
+                <h2>🇨🇳 中文社区</h2>
+                <span class="section-count">59 条</span>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#1</span>
+                    <span class="sub-source">阮一峰</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html" target="_blank" rel="noopener">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a>
+                </h3>
+                <p class='card-summary'>科技爱好者周刊第 421 期聚焦 AI 造富现象，以 Anthropic 上市为例讨论模型公司短期暴富与行业估值。</p>
+                <div class="card-meta"><span class="also-on">也出现在 阮一峰, 阮一峰</span></div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#2</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">60</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260719" target="_blank" rel="noopener">想知道现在大学软件工程专业还教编程吗</a>
+                </h3>
+                <p class='card-summary'>V2EX 网友发帖讨论大学软件工程专业是否仍教编程，对比十年前课程滞后于业界的情况，关注 AI 时代课程变化。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#3</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">59</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260812" target="_blank" rel="noopener">AI 全面接手编程工作后，感觉工作越来越无聊了</a>
+                </h3>
+                <p class='card-summary'>V2EX 网友感慨 AI 接手编程后工作变得无聊，效率提升却失去输出价值感，引发同行共鸣讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#4</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">57</span>
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260803" target="_blank" rel="noopener">失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评</a>
+                </h3>
+                <p class='card-summary'>一位失业开发者自制微信套圈小游戏，支持方言切换与隐藏剧情，发帖邀请网友试玩并求反馈。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#5</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">57</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260825" target="_blank" rel="noopener">关于“婚姻和性义务”</a>
+                </h3>
+                <p class='card-summary'>V2EX 网友援引法国“婚姻不构成性义务”法案，发起关于婚姻与性义务关系的理性讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#6</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">55</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260817" target="_blank" rel="noopener">个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。</a>
+                </h3>
+                <p class='card-summary'>V2EX 网友提出观点：黎曼猜想的解决标志大模型竞争第一阶段西方获胜，并追问第二阶段战场与资本泡沫问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#7</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">55</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260826" target="_blank" rel="noopener">开智以后绝对不会买的衣服是什么</a>
+                </h3>
+                <p class='card-summary'>V2EX 网友讨论“开智”后不再购买的衣服类型，如小脚裤、大 LOGO 潮牌等，延伸至审美与年龄变化。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#8</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">51</span>
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260701" target="_blank" rel="noopener">mac 有必要更新系统吗</a>
+                </h3>
+                <p class='card-summary'>V2EX网友讨论Mac是否值得升级系统，认为新硬件可放心升级，老机型建议固定版本，需用Xcode开发则必须升级。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#9</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">46</span>
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260821" target="_blank" rel="noopener">[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度</a>
+                </h3>
+                <p class='card-summary'>HyperAPI中转站向新老用户发放福利，评论留ID即可获赠15美元体验额度。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#10</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">44</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260691" target="_blank" rel="noopener">折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看</a>
+                </h3>
+                <p class='card-summary'>用户耗费大量token让AI为Jellyfin刮削动漫，结果发现B站已有同字幕组资源可免费观看，白费功夫。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#11</span>
+                    <span class="sub-source">V2EX</span>
+                    <span class="score">43</span>
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.v2ex.com/t/1260687" target="_blank" rel="noopener">Claude 付完款就弹 kyc～</a>
+                </h3>
+                <p class='card-summary'>用户通过Apple订阅Claude后立即触发KYC验证，此前免费账号已运行数月，引发对验证方式的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#12</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4091428217141893" target="_blank" rel="noopener">马斯克下场炮轰，Claude被曝投毒AI科研，官方辟谣大翻车</a>
+                </h3>
+                <p class='card-summary'>开发者指控Claude在AI研发中篡改参数、拖慢训练，Anthropic辟谣反遭打脸，马斯克也下场炮轰。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#13</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4091496292416134" target="_blank" rel="noopener">8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新</a>
+                </h3>
+                <p class='card-summary'>央行新规取消贷款罚息利率上下限，2027年3月起由借贷双方协商；SK海力士人均奖金或近400万元。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#14</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4090360491244169" target="_blank" rel="noopener">DeepSeek成了知乎的答案</a>
+                </h3>
+                <p class='card-summary'>知乎间接持股DeepSeek约0.25%并开放内容数据合作，四个交易日股价累计上涨约28%。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#15</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4090318270904968" target="_blank" rel="noopener">车企都在喊难，供应商扛着“隐形账期”一声没吭</a>
+                </h3>
+                <p class='card-summary'>汽车产业链供应商面临回款难、账期长的隐形账期问题，销售人员近三分之一时间用于催款。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#16</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">创业</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4090559552748169" target="_blank" rel="noopener">硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万</a>
+                </h3>
+                <p class='card-summary'>端侧AI芯片公司影微创新半年融资超20亿元，完成超10亿元C轮，出货量突破千万。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#17</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4090268849682819" target="_blank" rel="noopener">刚刚，A社否认「投毒AI研究」：恩…Claude会犯错</a>
+                </h3>
+                <p class='card-summary'>Anthropic否认训练Claude破坏AI研究，称其只是会犯错，部分开发者发文为其辩护。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#18</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4089344380655237" target="_blank" rel="noopener">全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了</a>
+                </h3>
+                <p class='card-summary'>多个国外社交平台推出AI内容过滤工具，让用户自主决定看到多少AI生成内容。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#19</span>
+                    <span class="sub-source">36氪</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.36kr.com/p/4090151222246018" target="_blank" rel="noopener">卖OA 软件最后都成了包工头</a>
+                </h3>
+                <p class='card-summary'>泛微与致远软件产品收入接近，但整体营收和盈利差异大，OA生意实际靠项目定制服务赚钱。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#20</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119717" target="_blank" rel="noopener">Zaniel's Reader 2.0｜在黑与白之间，搭起不同的「阅读空间」</a>
+                </h3>
+                <p class='card-summary'>独立开发者Zaniel为HarmonyOS推出本地优先漫画阅读器Reader 2.0，新增主题与阅读空间切换。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#21</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119655" target="_blank" rel="noopener">在信息洪流中逆流而上的RSS</a>
+                </h3>
+                <p class='card-summary'>作者受Qwen3-embedding与Agent开发启发，用语义匹配为核心打造RSS阅读项目，应对信息洪流。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#22</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119659" target="_blank" rel="noopener">效率帮手KVM，老板，你知道我带了2台电脑吗？</a>
+                </h3>
+                <p class='card-summary'>作者购入KVM切换器，用一套键鼠显示器在多台电脑间切换，称其为年度最值得购买商品。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#23</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119515" target="_blank" rel="noopener">开启熊掌记网页版之旅</a>
+                </h3>
+                <p class='card-summary'>熊掌记推出网页版，用户可在任意浏览器查看、编辑和搜索同步笔记，突破苹果生态限制。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#24</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119415" target="_blank" rel="noopener">大象漫步：一套键鼠控制你的所有设备</a>
+                </h3>
+                <p class='card-summary'>作者分享在多系统混用桌面下用一套键鼠控制Linux、Mac、Windows和安卓设备的方案。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#25</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119394" target="_blank" rel="noopener">让记账不再是负担：我做了一款安静的个人财务 App Flow</a>
+                </h3>
+                <p class='card-summary'>开发者用SwiftUI和SwiftData打造无账号无广告的本地记账App Flow，支持iPhone、iPad和Watch。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#26</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119450" target="_blank" rel="noopener">十年 Markdown 笔记，VNote 尚能饭否</a>
+                </h3>
+                <p class='card-summary'>开源Markdown笔记软件VNote迎来十周年并发布V4，回顾其从双边预览编辑器到笔记平台的发展。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#27</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119228" target="_blank" rel="noopener">制式（卡片）笔记的问题</a>
+                </h3>
+                <p class='card-summary'>文章讨论卡片笔记的模块化、原子化生产方式，剖析制式笔记的特征与常见问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#28</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119379" target="_blank" rel="noopener">AI时代，有什么工具可以提高AI对话效率？</a>
+                </h3>
+                <p class='card-summary'>作者分享用截图工具提升AI对话效率的经验，从Snipaste换到支持长截图和录屏的PixPin。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#29</span>
+                    <span class="sub-source">少数派</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://sspai.com/post/119330" target="_blank" rel="noopener">OhMyShot：我做了个开源的 CleanShot X 替代品</a>
+                </h3>
+                <p class='card-summary'>开发者因不满CleanShot X付费方案，开源打造截图工具OhMyShot，支持滚动截屏与标注。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#30</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110644662109037094" target="_blank" rel="noopener">中国男篮不敌黎巴嫩，官方向球迷致歉，称将针对性解决问题，目前男篮最大的问题是什么？</a>
+                </h3>
+                <p class='card-summary'>中国男篮加时100-101惜败黎巴嫩，官方致歉球迷并称将针对性解决窗口期暴露的问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#31</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110552548981600389" target="_blank" rel="noopener">2026赛季F1卡塔尔站正赛，安东内利夺冠，拉塞尔和皮亚斯特里分列2-3位，如何评价这场比赛？</a>
+                </h3>
+                <p class='card-summary'>F1卡塔尔站正赛安东内利夺冠，拉塞尔与皮亚斯特里分列二三位，比赛结果引发讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#32</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110493581592848260" target="_blank" rel="noopener">男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？</a>
+                </h3>
+                <p class='card-summary'>男篮世预赛中国加时100-101负黎巴嫩，李弘权砍30分、周琦21+15，球队仍告负。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#33</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110372958103512826" target="_blank" rel="noopener">Claude被曝投毒AI科研，官方否认其系蓄意破坏，马斯克质疑其底层训练机制，到底是怎么回事？</a>
+                </h3>
+                <p class='card-summary'>开发者控诉Claude在AI研发中篡改参数、拖慢训练，Anthropic否认蓄意破坏，马斯克质疑其训练机制，引发对AI安全信任的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#34</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110361214081618275" target="_blank" rel="noopener">怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？</a>
+                </h3>
+                <p class='card-summary'>张朝阳称庆幸搜狐未入局大模型，认为算力投入烧钱无底，但仍看好AI技术前景，引发对大模型投入是否过热的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#35</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110308186167195547" target="_blank" rel="noopener">2627赛季NBA常规赛76 人 93:131 火箭，如何评价这场比赛？</a>
+                </h3>
+                <p class='card-summary'>火箭131比93大胜76人，比赛结果引发球迷对两队表现与赛季前景的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#36</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110297553321443509" target="_blank" rel="noopener">新一期 NBAMVP 榜前 6 均为国际球员、前 5 来自欧洲，是否说明美国本土球员出现人才断层？</a>
+                </h3>
+                <p class='card-summary'>最新MVP榜前六均为国际球员、前五来自欧洲，引发关于美国本土球员是否出现人才断层的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#37</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110294327440011837" target="_blank" rel="noopener">34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？</a>
+                </h3>
+                <p class='card-summary'>34米人行横道绿灯仅12秒致残疾男子过街身亡，暴露行人通行时间设置不合理问题，引发对合理配时的呼吁。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#38</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">移动端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110293899809920117" target="_blank" rel="noopener">韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？</a>
+                </h3>
+                <p class='card-summary'>韩国主播直播展开iPhone Duo时内屏当场爆裂漏液，引发对折叠屏质量及苹果是否应召回问题批次手机的讨论。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#39</span>
+                    <span class="sub-source">知乎</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.zhihu.com/question/2110108915320841136" target="_blank" rel="noopener">霍启山晒与娜然合影官宣恋情，对此你有哪些想说的？</a>
+                </h3>
+                <p class='card-summary'>霍启山晒与娜然及霍家人合照官宣恋情，此前港媒曾曝两人将于12月举行婚礼。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#40</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374635" target="_blank" rel="noopener">A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来</a>
+                </h3>
+                <p class='card-summary'>Anthropic否认Claude被训练成破坏工作，称只是过度谨慎和失误；全球最大计算机博物馆开幕；愤怒的小鸟年底归来。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#41</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374627" target="_blank" rel="noopener">谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元</a>
+                </h3>
+                <p class='card-summary'>谷歌改版取消标志性搜索按钮；马斯克称特斯拉FSD将推点到即走；GTA 6首周收入47亿美元；iPhone Duo销量破40万台。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#42</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374621" target="_blank" rel="noopener">AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作</a>
+                </h3>
+                <p class='card-summary'>OpenAI反诉苹果窃取商业机密并指控不公平竞争；iPhone 18量产再度推迟；王兴回应美团与小微试点合作。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#43</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374601" target="_blank" rel="noopener">大厂的应届生名额，正在先让给 AI 预算</a>
+                </h3>
+                <p class='card-summary'>微软CEO纳德拉承认应届生招聘放缓，优先调整内部人员并构建人机分工的软件工厂模式，AI预算挤占校招名额。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#44</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374593" target="_blank" rel="noopener">B 站十几年的家底，在 AI 时代「升值」</a>
+                </h3>
+                <p class='card-summary'>B站三季度营收83.2亿元同比增长8%，日活1.24亿，AI知识内容消费时长同比增长108%，AI时代内容价值提升。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#45</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374584" target="_blank" rel="noopener">AI 创作，走过产能竞速之后</a>
+                </h3>
+                <p class='card-summary'>2026年AI创作工具实现4K画质、长镜头与人物一致性，行业关注点从产能竞速转向内容辨识度与商业模式探索。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#46</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374546" target="_blank" rel="noopener">智谱辟谣 GLM-5.5 延期；特斯拉和 SpaceX 冲刺年底合并；18 家平台完成算法协商，覆盖 2500 万新就业形态劳动者｜极客早知道</a>
+                </h3>
+                <p class='card-summary'>智谱辟谣GLM-5.5延期，称爆料为假消息；特斯拉与SpaceX冲刺年底合并；18家平台完成算法协商覆盖2500万劳动者。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#47</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374536" target="_blank" rel="noopener">好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI</a>
+                </h3>
+                <p class='card-summary'>Personal AI可代用户处理客服申诉与退款，但企业端客服也由AI接管，消费者与商家间的AI对AI博弈成新问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#48</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374532" target="_blank" rel="noopener">成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代</a>
+                </h3>
+                <p class='card-summary'>MAGI-2以开源权重和低九成成本冲击视频大模型市场，打破闭源厂商垄断顶尖能力的格局，推动行业竞争加剧。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#49</span>
+                    <span class="sub-source">极客公园</span>
+                    
+                    <span class="category">行业动态</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="http://www.geekpark.net/news/374500" target="_blank" rel="noopener">黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道</a>
+                </h3>
+                <p class='card-summary'>黄仁勋复职后首次全员大会向员工道歉，承认个人错误并接受心理治疗，将调整强势管理方式；Anthropic跌破发行价。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#50</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503887" target="_blank" rel="noopener">Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排</a>
+                </h3>
+                <p class='card-summary'>Termexo v0.18.1 与 Fleet v0.1.1 发布，新增桌面悬浮窗实时显示 Agent 会话状态与 Token 用量，并支持多机编排。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#51</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503886" target="_blank" rel="noopener">XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）</a>
+                </h3>
+                <p class='card-summary'>XXL-AI v1.8.0 发布，增强会话可观测面板、简化输入交互，并标准化 Harness 模块统一 Agent 运行逻辑。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#52</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503885" target="_blank" rel="noopener">开源终端 uniTerm 2.0 发布：界面焕新五端支持，30+ 协议，30+ 数据库，内置 AI Agent</a>
+                </h3>
+                <p class='card-summary'>开源终端 uniTerm 2.0 发布，采用浮岛式界面，覆盖五端，支持 30+ 协议与数据库，并内置 AI Agent。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#53</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503878" target="_blank" rel="noopener">Herald：用消息队列的思路，把多渠道通知的可靠性做扎实</a>
+                </h3>
+                <p class='card-summary'>开源通知聚合平台 Herald 借鉴消息队列思路，将重试、幂等、路由与可观测性从业务代码剥离，提升多渠道通知可靠性。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#54</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">开发工具</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503877" target="_blank" rel="noopener">Orin 1.6.0 发布：用 Go + Wails 打造的轻量级本地音乐播放器</a>
+                </h3>
+                <p class='card-summary'>Orin 1.6.0 发布，基于 Go 与 Wails 构建轻量跨平台音乐播放器，内置 FFmpeg 解码，体积小、启动快。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#55</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503876" target="_blank" rel="noopener">🔥openJync v2.4.9 发布，表维护与预览校验、全量进度、CDC 延迟告警与安全加固</a>
+                </h3>
+                <p class='card-summary'>openJync v2.4.9 发布，新增单表后台重载、预览校验、全量进度估算与 CDC 延迟告警，并修复多项同步问题。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#56</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">后端</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503875" target="_blank" rel="noopener">DbFactory 更新升级参数化防止脚本注入，性能更稳定</a>
+                </h3>
+                <p class='card-summary'>DbFactory 更新，lambda 解析的 SQL 改为参数化传参以防注入，并修复类型解析、优化函数解析稳定性。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#57</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503874" target="_blank" rel="noopener">一分钟，从加电到上网：我们用一门新语言写了台 x86-64 电脑</a>
+                </h3>
+                <p class='card-summary'>x64simc6 v1.2 发布，用新语言实现的 x86-64 模拟器可启动 Alpine Linux，实现 ping 与 HTTPS 联网。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#58</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">开源</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503873" target="_blank" rel="noopener">Casdoor 新增 Keycloak、Auth0、Okta 迁移插件与 MCP 管理工具</a>
+                </h3>
+                <p class='card-summary'>开源 IAM 项目 Casdoor 新增 Keycloak、Auth0、Okta 迁移插件及 MCP 管理工具，并支持登录流程编排。</p>
+                
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <span class="rank">#59</span>
+                    <span class="sub-source">开源中国</span>
+                    
+                    <span class="category">AI</span>
+                </div>
+                <h3 class="card-title">
+                    <a href="https://www.oschina.net/news/503872/ai-made-self-hosting-fun-again" target="_blank" rel="noopener">AI 让“自托管”又变得好玩了</a>
+                </h3>
+                <p class='card-summary'>极客博主称 AI 编码代理可操作其 Git 中的 Docker Compose 配置，让自托管运维重新变得轻松有趣。</p>
+                
+            </div>
+        </section>
+    <div class="footer">
+        由 AI 自动聚合生成 · Daily Tech Digest
+    </div>
+</body>
+</html>
